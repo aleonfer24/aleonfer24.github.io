@@ -9,9 +9,9 @@
         "image": "assets/north2.jpg"
       },
       {
-        "name": "AlejandrIA · Agente LLM para procesos internos",
-        "description": "Orquestación de pipelines con LangChain y RAG en AWS. Observabilidad, prompts y policies.",
-        "tech": ["AWS", "Python", "LangChain", "RAG", "DynamoDB"],
+        "name": "AIMIGO · Agente LLM + NLP bot empático de acompañamiento emocional",
+        "description": "Asistente conversacional y chatbot en castellano con análisis de sentimiento, TTS/STT y movimiento autónomo. RAG y DB vectorial.",
+        "tech": ["Streamlit", "Python", "LangChain", "RAG", "PostgresSQL", "Heroku", "HuggingFace", "pysentimiento"],
         "repo": "https://github.com/tuusuario/alejandria"
       },
       {
