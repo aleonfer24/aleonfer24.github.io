@@ -1,0 +1,26 @@
+{
+    "projects": [
+      {
+        "name": "North2 · Robot de compañía (Raspberry + Arduino)",
+        "description": "Asistente conversacional en castellano con análisis de sentimiento, TTS/STT y movimiento autónomo. RAG y DB vectorial.",
+        "tech": ["Python", "Raspberry Pi", "Arduino", "HuggingFace", "pysentimiento", "LangChain"],
+        "demo": "https://tu-demo-north2.example.com",
+        "repo": "https://github.com/tuusuario/north2",
+        "image": "assets/north2.jpg"
+      },
+      {
+        "name": "AlejandrIA · Agente LLM para procesos internos",
+        "description": "Orquestación de pipelines con LangChain y RAG en AWS. Observabilidad, prompts y policies.",
+        "tech": ["AWS", "Python", "LangChain", "RAG", "DynamoDB"],
+        "repo": "https://github.com/tuusuario/alejandria"
+      },
+      {
+        "name": "VisionBank · Detección de fraude documental",
+        "description": "Clasificación CV con YOLOv y post-procesado en Keras/TensorFlow. API de inferencia en FastAPI.",
+        "tech": ["YOLOv", "TensorFlow", "Keras", "FastAPI", "Docker"],
+        "demo": "https://visionbank.example.com",
+        "image": "assets/visionbank.png"
+      }
+    ]
+  }
+  
